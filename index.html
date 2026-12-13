@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's For Dinner</title>
+
+    <!-- web site icon -->
+    <link rel="icon" href="./Images/page-icon.png" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="./CSS/all.min.css" />
+
+    <!-- Bootstrap Style links -->
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css" />
+
+    <!-- Main Style links -->
+    <link rel="stylesheet" href="./CSS/style.css" />
+</head>
+
+<body>
+    <!-- Start Header -->
+    <header class="site-header bg-white border-bottom border-2 shadow-sm">
+        <div class="container px-3 px-md-4 py-3 d-flex align-items-center justify-content-between">
+            <div class="d-flex align-items-center gap-3">
+                <span class="brand-logo rounded-circle text-white d-flex justify-content-center align-items-center"><i class="fa-solid fa-utensils fs-5"></i
+          ></span>
+                <span>
+            <h1 class="fs-3 fw-bold mb-0">What's For Dinner</h1>
+            <p class="small mb-0 text-muted">Your daily meal inspiration</p>
+          </span>
+            </div>
+
+            <div class="header-actions d-flex align-items-center gap-1">
+                <button class="icon-btn border-0 rounded-circle bg-transparent" aria-label="Saved recipes">
+            <i class="fa-solid fa-bookmark fs-5"></i>
+          </button>
+                <button class="icon-btn border-0 rounded-circle bg-transparent" aria-label="History">
+            <i class="fa-solid fa-clock-rotate-left fs-5"></i>
+          </button>
+                <button class="icon-btn border-0 rounded-circle bg-transparent" aria-label="Settings">
+            <i class="fa-solid fa-gear fs-5"></i>
+          </button>
+                <img class="avatar rounded-circle object-fit-cover" src="./Images/avatar.jpg" alt="Profile" />
+            </div>
+        </div>
+    </header>
+    <!-- End Header -->
+
+    <!-- Start Main Section -->
+
+    <main class="container py-4">
+        <div class="card border-0 shadow rounded-4 overflow-hidden">
+            <div class="row h-100 g-0">
+                <!-- Image -->
+                <div class="col-lg-5 position-relative bg-warning-subtle">
+                    <img id="recipe-image" alt="Recipe photo" class="w-100 h-100 object-fit-cover" style="min-height: 420px" />
+
+                    <span class="position-absolute top-0 start-0 m-3 bg-white rounded-pill px-3 py-2 shadow-sm">
+              <i class="fa-solid fa-star text-warning"></i> <strong id="recipe-rating"></strong>
+              <small id="recipe-reviews" class="text-secondary"></small>
+            </span>
+
+                    <div class="position-absolute bottom-0 start-0 end-0 m-4 px-3 py-4 bg-white bg-opacity-100 rounded-4 d-flex justify-content-around text-center">
+                        <div>
+                            <i class="fa-solid fa-clock color-orange fs-5"></i>
+                            <small class="d-block text-secondary">Prep Time</small>
+                            <strong id="recipe-prep"></strong>
+                        </div>
+                        <div>
+                            <i class="fa-solid fa-fire-burner text-danger fs-5"></i>
+                            <small class="d-block text-secondary">Cook Time</small>
+                            <strong id="recipe-cook"></strong>
+                        </div>
+                        <div>
+                            <i class="fa-solid fa-users text-primary fs-5"></i>
+                            <small class="d-block text-secondary">Servings</small><strong id="recipe-servings"></strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Details -->
+                <div class="col-lg-7 p-4 d-flex flex-column">
+                    <div class="mb-2">
+                        <span id="recipe-difficulty" class="badge rounded-pill bg-pill text-success px-3 py-2"></span>
+                        <span id="recipe-cuisine" class="badge rounded-pill bg-primary-subtle text-primary px-3 py-2"></span>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-start">
+                        <h2 id="recipe-title" class="display-6 fw-bold">Caprese Sandwich</h2>
+                        <div class="d-flex gap-2">
+                            <button class="btn-save bg-btn-color rounded-3 border-0" aria-label="Save">
+                  <i class="fa-solid fa-bookmark color-orange"></i>
+                </button>
+                            <button class="btn-save bg-btn-color rounded-3 border-0" aria-label="Share">
+                  <i class="fa-solid fa-share-nodes color-orange"></i>
+                </button>
+                        </div>
+                    </div>
+                    <p id="recipe-description" class="text-secondary">
+                        Fresh Italian sandwich with mozzarella, tomato, and basil
+                    </p>
+                    <!-- Attention alert -->
+                    <div id="long-time-alert" class="d-none d-flex align-items-center gap-3 bg-alert border-start border-4 border-danger rounded-3 p-3 mb-3">
+                        <i class="fa-solid fa-triangle-exclamation fs-4 text-danger"></i>
+                        <div>
+                            <strong class="d-block text-danger-emphasis">Extended Preparation Time</strong>
+                            <small class="text-danger">This recipe requires more than 45 minutes to prepare. Plan accordingly!</small
+                >
+              </div>
+            </div>
+            <!-- Tabs -->
+            <ul class="nav nav-underline nav-fill border-bottom pb-3 mb-3 recipe-tabs" role="tablist">
+              <li class="nav-item">
+                <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#ingredients" type="button$1$2">
+                  <i class="fa-solid fa-list-check me-1$1$2"></i>Ingredients
+                </button>
+              </li>
+              <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#instructions" type="button">
+                  <i class="fa-solid fa-book-open me-1"></i>Instructions
+                </button>
+              </li>
+              <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#nutrition" type="button">
+                  <i class="fa-solid fa-chart-pie me-1"></i>Nutrition
+                </button>
+              </li>
+              <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tips" type="button">
+                  <i class="fa-solid fa-lightbulb me-1"></i>Chef's Tips
+                </button>
+              </li>
+            </ul>
+
+            <div class="tab-content">
+              <div class="tab-pane fade scroll-pink rounded-4 p-4 mb-5 bg-div-subtle show active" id="ingredients">
+                <ol id="ingredients-list" class="list-unstyled mb-0"></ol>
+              </div>
+
+              <div class="tab-pane fade scroll-pink rounded-4 p-2 mb-5" id="instructions">
+                <ol id="instructions-list" class="list-unstyled mb-0"></ol>
+              </div>
+
+              <div class="tab-pane fade scroll-pink" id="nutrition">
+                <div class="row row-cols-1 row-cols-sm-2 g-3">
+                  <div class="col">
+                    <div class="d-flex align-items-center gap-3 bg-body-tertiary rounded-3 p-3">
+                      <span class="rounded-3 bg-warning-subtle color-orange p-2"><i class="fa-solid fa-fire"></i></span>
+                      <span class="text-secondary fw-semibold">Calories</span>
+                      <strong id="nutrition-calories" class="ms-auto fs-5"></strong>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="d-flex align-items-center gap-3 bg-body-tertiary rounded-3 p-3">
+                      <span class="rounded-3 bg-primary-subtle text-primary p-2"
+                        ><i class="fa-solid fa-dumbbell"></i
+                      ></span>
+                      <span class="text-secondary fw-semibold">Protein</span>
+                      <strong id="nutrition-protein" class="ms-auto fs-5"></strong>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="d-flex align-items-center gap-3 bg-body-tertiary rounded-3 p-3">
+                      <span class="rounded-2 bg-warning-subtle text-warning p-2"
+                        ><i class="fa-solid fa-wheat-awn"></i
+                      ></span>
+                      <span class="text-secondary fw-semibold">Carbohydrates</span>
+                      <strong id="nutrition-carbs" class="ms-auto fs-5"></strong>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="d-flex align-items-center gap-3 bg-body-tertiary rounded-3 p-3">
+                      <span class="rounded-2 bg-danger-subtle text-danger p-2"
+                        ><i class="fa-solid fa-droplet"></i
+                      ></span>
+                      <span class="text-secondary fw-semibold">Fat</span>
+                      <strong id="nutrition-fat" class="ms-auto fs-5"></strong>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="d-flex align-items-center gap-3 bg-body-tertiary rounded-3 p-3">
+                      <span class="rounded-2 bg-success-subtle text-success p-2"
+                        ><i class="fa-solid fa-seedling"></i
+                      ></span>
+                      <span class="text-secondary fw-semibold">Fiber</span>
+                      <strong id="nutrition-fiber" class="ms-auto fs-5"></strong>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="d-flex align-items-center gap-3 bg-body-tertiary rounded-3 p-3">
+                      <span class="rounded-2 bg-danger-subtle text-pink p-2"><i class="fa-solid fa-cube"></i></span>
+                      <span class="text-secondary fw-semibold">Sodium</span>
+                      <strong id="nutrition-sodium" class="ms-auto fs-5"></strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-pane fade scroll-pink pt-2 pb-5" id="tips">
+                <ul id="tips-list" class="list-unstyled mb-0"></ul>
+              </div>
+            </div>
+
+            <div class="border-top pt-4 mt-auto">
+              <button id="try-another" class="btn btn-another text-white fw-bold shadow-sm" type="button">
+                <i class="fa-solid fa-rotate me-2"></i>Try Another Recipe
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- End Main Section -->
+
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+    <script src="./JS/main.js"></script>
+  </body>
+</html>

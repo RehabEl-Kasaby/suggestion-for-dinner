@@ -1,0 +1,172 @@
+/* Global Style */
+
+:root {
+    --main-color: #ff5700;
+    --orange-sutable: #e17100;
+    --ink: #14142b;
+    --line: #e9ebf0;
+    --icon-color: #4a5565;
+}
+
+body {
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.color-orange-sutable {
+    color: var(--orange-sutable);
+}
+
+.color-orange {
+    color: var(--main-color);
+}
+
+.bg-orange {
+    background-color: var(--main-color);
+}
+
+.bg-div-subtle {
+    background-color: #fffbeb;
+}
+
+.bg-mark {
+    color: #e17100;
+}
+
+.bg-pill {
+    background-color: #dbfce7;
+}
+
+.bg-btn-color {
+    background-color: #ffedd4;
+}
+
+
+/* ---------- Start Header ---------- */
+
+.site-header {
+    border-color: #e7e2d4;
+}
+
+.brand-logo {
+    background: var(--main-color);
+    height: 52px;
+    width: 52px;
+}
+
+.icon-btn {
+    color: var(--icon-color);
+    transition: background 0.2s, color 0.2s;
+}
+
+.icon-btn:hover {
+    color: var(--main-color);
+}
+
+.avatar {
+    border: 2px solid #f0a35e;
+    height: 44px;
+    margin-left: 0.5rem;
+    width: 44px;
+}
+
+.avatar:hover {
+    cursor: pointer;
+}
+
+
+/* ---------- End Header ---------- */
+
+
+/* ---------- Start main section ---------- */
+
+.recipe-tabs {
+    --bs-nav-link-color: #6b7280;
+    --bs-nav-link-hover-color: var(--main-color);
+    --bs-nav-underline-link-active-color: var(--main-color);
+}
+
+.num {
+    align-items: center;
+    display: inline-flex;
+    height: 1.6rem;
+    justify-content: center;
+    padding: 0;
+    width: 1.6rem;
+}
+
+.btn-another {
+    background: linear-gradient(90deg, #f44600, #ff5210, #fb2f35);
+    border-radius: 0.625rem;
+    font-size: 0.9rem;
+    padding: 0.85rem 1.5rem;
+    transition: 0.25s;
+}
+
+.btn-another:hover {
+    filter: brightness(0.92);
+    transform: scale(105%);
+}
+
+.num-bg {
+    border-radius: 0.9375rem;
+    padding: 0.5rem 1rem;
+}
+
+.scroll-pink {
+    height: 320px;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ffdbd2;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover,
+::-webkit-scrollbar-thumb:active {
+    background: #b46653;
+}
+
+::-webkit-scrollbar-button:single-button {
+    background: no-repeat center / 6px;
+    height: 12px;
+}
+
+::-webkit-scrollbar-button:single-button:vertical:decrement {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M5 2 9 8H1z' fill='%23f7c6bd'/%3E%3C/svg%3E");
+}
+
+::-webkit-scrollbar-button:single-button:vertical:increment {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M5 8 9 2H1z' fill='%23f7c6bd'/%3E%3C/svg%3E");
+}
+
+.square-orange {
+    border-radius: 0.9rem;
+    padding: 15px 20px;
+}
+
+.text-pink {
+    color: var(--bs-pink);
+}
+
+.btn-save {
+    padding: 0.625rem 0.85rem;
+    transition: 0.2s;
+}
+
+.btn-save:hover {
+    background-color: #ffd6a8;
+}
+
+.bg-alert {
+    background-color: #fef2f2;
+}
+
+
+/* ---------- End main section ---------- */
