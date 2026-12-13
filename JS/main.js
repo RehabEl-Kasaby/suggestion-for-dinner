@@ -3,7 +3,7 @@
 const recipes = [{
         title: 'Burger Sandwich',
         description: 'Juicy homemade burger with all the fixings',
-        image: './Images/burger.jfif',
+        image: 'Images/burger.jfif',
         rating: 4.6,
         reviews: 421,
         difficulty: 'Easy',
