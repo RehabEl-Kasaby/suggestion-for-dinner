@@ -3,7 +3,7 @@
 const recipes = [{
         title: 'Burger Sandwich',
         description: 'Juicy homemade burger with all the fixings',
-        image: '../Images/burger.jfif',
+        image: './Images/burger.jfif',
         rating: 4.6,
         reviews: 421,
         difficulty: 'Easy',
@@ -47,7 +47,7 @@ const recipes = [{
     {
         title: 'Caprese Sandwich',
         description: 'Fresh Italian sandwich with mozzarella, tomato, and basil',
-        image: '../Images/main-photo.jfif',
+        image: './Images/main-photo.jfif',
         rating: 4.5,
         reviews: 189,
         difficulty: 'Easy',
@@ -90,7 +90,7 @@ const recipes = [{
     {
         title: 'Spaghetti Carbonara',
         description: 'Creamy Roman pasta with eggs, cheese, and crispy pancetta',
-        image: '..//Images/spaghetti.jpg',
+        image: './Images/spaghetti.jpg',
         rating: 4.8,
         reviews: 312,
         difficulty: 'Medium',
@@ -131,7 +131,7 @@ const recipes = [{
     {
         title: 'Chicken Fajitas',
         description: 'Sizzling chicken strips with peppers and onions in warm tortillas',
-        image: '..//Images/chicken-fajitas.jfif',
+        image: './Images/chicken-fajitas.jfif',
         rating: 4.4,
         reviews: 267,
         difficulty: 'Easy',
@@ -174,7 +174,7 @@ const recipes = [{
     {
         title: 'Greek Salad',
         description: 'Crisp, fresh salad with feta, olives, and a lemony dressing',
-        image: '..//Images/greek-salad.jpg',
+        image: './Images/greek-salad.jpg',
         rating: 4.3,
         reviews: 148,
         difficulty: 'Easy',
